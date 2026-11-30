@@ -1,11 +1,10 @@
-# Motor de Valoración y Reservas Actuariales de Vida
-
 # 📠 Motor de Valoración y Reservas Actuariales de Vida
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.11-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458.svg)
 ![Plotly](https://img.shields.io/badge/Plotly-Data_Visualization-3F4F75.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## 📌 Descripción del Proyecto
 Este proyecto es un dashboard interactivo desarrollado en Python y Streamlit diseñado para la valoración técnica y el cálculo dinámico de **Reservas Matemáticas** para productos tradicionales de seguros de vida individual.
@@ -26,12 +25,33 @@ La reserva en el año $t$ se define como el valor presente de los beneficios fut
 
 ```math
 {}_{t}V_x = \frac{M_{x+t}}{D_{x+t}} - P \cdot \frac{N_{x+t} - N_{x+m}}{D_{x+t}}
+```
 
 *(Si $t \ge m$, el componente de primas futuras es nulo).*
 
 ## 🚀 Instalación y Ejecución Local
 
-1. Clona el repositorio:
+1. Clona el repositorio y entra en la carpeta del proyecto:
    ```bash
-   git clone [https://github.com/tu-usuario/cotizador-reservas-actuariales.git](https://github.com/tu-usuario/cotizador-reservas-actuariales.git)
+   git clone https://github.com/gabriel-read/cotizador-reservas-actuariales.git
    cd cotizador-reservas-actuariales
+   ```
+
+2. Crea y activa un entorno virtual (recomendado):
+   ```bash
+   python -m venv .venv
+   # Windows:
+   .venv\Scripts\activate
+   # macOS / Linux:
+   source .venv/bin/activate
+   ```
+
+3. Instala las dependencias:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Ejecuta la aplicación en Streamlit:
+   ```bash
+   streamlit run app.py
+   ```

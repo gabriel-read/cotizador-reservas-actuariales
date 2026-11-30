@@ -8,5 +8,5 @@ venv/
 env/
 .env
 
-# Streamlit
-.streamlit/
+# Streamlit (ignore secrets, keep config.toml tracked)
+.streamlit/secrets.toml
